@@ -1,0 +1,6 @@
+{
+  "name": "PET B1 Writing Corrector",
+  "description": "An online writing grader for Cambridge English B1 Preliminary (PET), with dynamic criteria-based feedback, comprehension-impact error analysis, and adaptive remedial practice drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
